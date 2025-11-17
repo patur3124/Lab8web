@@ -11,8 +11,11 @@
 # 4. Membuat file index untuk menampilkan data
 <img width="787" height="256" alt="my4" src="https://github.com/user-attachments/assets/caad6483-1b25-4f2c-b3e2-72ad01bcd170" />
 
-# 5. menambah data
+# 5. menambah 
 <img width="1080" height="684" alt="my5" src="https://github.com/user-attachments/assets/69615817-8562-4c19-9788-612eb918bae4" />
 
-# 6. mengubah data
+# 6. mengubah
+<img width="510" height="601" alt="image" src="https://github.com/user-attachments/assets/85c9ec9a-da67-419f-8be1-553dd54e392c" />
+
+# 7. menghapus / delete
 
