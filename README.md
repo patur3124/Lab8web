@@ -1,0 +1,18 @@
+# Lab8web
+# 1. Membuat tabel
+<img width="760" height="220" alt="my1" src="https://github.com/user-attachments/assets/9372a138-b280-4e3d-834e-da7e983fde0b" />
+
+# 2. Menambah data
+<img width="577" height="284" alt="my2" src="https://github.com/user-attachments/assets/6519a252-c721-48fe-bae1-019739626f53" />
+
+# 3. Membuat file koneksi database
+<img width="563" height="184" alt="my3" src="https://github.com/user-attachments/assets/8c3323eb-9014-4a9e-9403-c3fc55016f1c" />
+
+# 4. Membuat file index untuk menampilkan data
+<img width="787" height="256" alt="my4" src="https://github.com/user-attachments/assets/caad6483-1b25-4f2c-b3e2-72ad01bcd170" />
+
+# 5. menambah data
+<img width="1080" height="684" alt="my5" src="https://github.com/user-attachments/assets/69615817-8562-4c19-9788-612eb918bae4" />
+
+# 6. mengubah data
+
