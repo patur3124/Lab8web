@@ -18,4 +18,4 @@
 <img width="510" height="601" alt="image" src="https://github.com/user-attachments/assets/85c9ec9a-da67-419f-8be1-553dd54e392c" />
 
 # 7. menghapus / delete
-
+<img width="623" height="451" alt="my5hps" src="https://github.com/user-attachments/assets/49c7a850-b7b1-4411-9f20-1ceac425b109" />
